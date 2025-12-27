@@ -78,7 +78,7 @@ export default function Home() {
             Welcome to
           </h1>
           <h2 className="text-7xl md:text-9xl font-extrabold text-orange-500 animate-bounce-slow">
-            ABBAS
+            ABBAS'
           </h2>
           <h3 className="text-4xl md:text-6xl font-bold text-orange-700">
             Website! 🎉
@@ -146,7 +146,7 @@ export default function Home() {
           >
             <div className="text-5xl mb-3">💬</div>
             <h3 className="text-2xl font-bold text-orange-700">Notes</h3>
-            <p className="text-orange-600 mt-2">Leave a message for Abbas!</p>
+            <p className="text-orange-600 mt-2">Messages from Abbas!</p>
           </Link>
 
           <Link 
